@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cycling — Parth's Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <ul>
+        <img src="Strava logo.png" alt="Strava Logo" style="width: 50px; height: 50px; margin-right: 8px;">
+        <li><span class="nav-heading">🏃 Parth's Strava Dashboard</span></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="runs.html">Runs</a></li>
+        <li><a href="cycling.html" class="active">Cycling</a></li>
+        <li><a href="stats.html">Stats</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="log.html">Log Activity</a></li>
+    </ul>
+</nav>
+
+<div class="page">
+
+    <h1>🚴 Cycling Rides</h1>
+    <!-- CYCLING STATS CARDS -->
+    <div class="card-row">
+        <div class="stat-card blue">
+            <div class="label">Total Rides</div>
+            <div class="value">5</div>
+            <div class="note">Jan – Mar 2026</div>
+        </div>
+        <div class="stat-card blue">
+            <div class="label">Total Distance</div>
+            <div class="value">71.20 km</div>
+        </div>
+        <div class="stat-card blue">
+            <div class="label">Average Speed</div>
+            <div class="value">14.1 km/h</div>
+        </div>
+        <div class="stat-card blue">
+            <div class="label">Longest Ride</div>
+            <div class="value">20.48 km</div>
+            <div class="note">22 Mar 2026</div>
+        </div>
+    </div>
+
+    <div class="card-row-2">
+        <div class="stat-card blue">
+            <div class="label">Total Time</div>
+            <div class="value">5h 42m</div>
+        </div>
+        <div class="stat-card blue">
+            <div class="label">Total Elevation</div>
+            <div class="value">247.4 m</div>
+        </div>
+    </div>
+
+    <!-- ALL 5 RIDES AS CARDS -->
+    <h2>All 5 Rides</h2>
+    <div class="card-grid">
+
+        <div class="activity-card cycling">
+            <div class="ac-date">07 Jan 2026</div>
+            <div class="ac-name">🚴 Ride #1</div>
+            <div class="ac-metrics">
+                <div><div class="m-label">Distance</div><div class="m-value">7.83 km</div></div>
+                <div><div class="m-label">Avg Speed</div><div class="m-value">9.2 km/h</div></div>
+                <div><div class="m-label">Duration</div><div class="m-value">50m</div></div>
+            </div>
+        </div>
+
+        <div class="activity-card cycling">
+            <div class="ac-date">22 Feb 2026</div>
+            <div class="ac-name">🚴 Ride #2</div>
+            <div class="ac-metrics">
+                <div><div class="m-label">Distance</div><div class="m-value">12.13 km</div></div>
+                <div><div class="m-label">Avg Speed</div><div class="m-value">21.3 km/h</div></div>
+                <div><div class="m-label">Duration</div><div class="m-value">34m</div></div>
+            </div>
+        </div>
+
+        <div class="activity-card cycling">
+            <div class="ac-date">22 Feb 2026</div>
+            <div class="ac-name">🚴 Ride #3</div>
+            <div class="ac-metrics">
+                <div><div class="m-label">Distance</div><div class="m-value">14.15 km</div></div>
+                <div><div class="m-label">Avg Speed</div><div class="m-value">19.1 km/h</div></div>
+                <div><div class="m-label">Duration</div><div class="m-value">44m</div></div>
+            </div>
+        </div>
+
+        <div class="activity-card cycling">
+            <div class="ac-date">19 Mar 2026</div>
+            <div class="ac-name">🚴 Ride #4</div>
+            <div class="ac-metrics">
+                <div><div class="m-label">Distance</div><div class="m-value">16.61 km</div></div>
+                <div><div class="m-label">Avg Speed</div><div class="m-value">11.4 km/h</div></div>
+                <div><div class="m-label">Duration</div><div class="m-value">1h 27m</div></div>
+            </div>
+        </div>
+
+        <div class="activity-card cycling">
+            <div class="ac-date">22 Mar 2026</div>
+            <div class="ac-name">🚴 Ride #5 — Longest!</div>
+            <div class="ac-metrics">
+                <div><div class="m-label">Distance</div><div class="m-value">20.48 km</div></div>
+                <div><div class="m-label">Avg Speed</div><div class="m-value">9.6 km/h</div></div>
+                <div><div class="m-label">Duration</div><div class="m-value">2h 7m</div></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ALL RIDES TABLE -->
+    <h2>Ride Log</h2>
+    <table class="blue-head">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Date</th>
+                <th>Distance</th>
+                <th>Avg Speed</th>
+                <th>Duration</th>
+                <th>Elevation</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>5</strong></td>
+                <td>22 Mar 2026</td>
+                <td><strong>20.48 km</strong></td>
+                <td>9.6 km/h</td>
+                <td>2h 7m</td>
+                <td>+92.4m</td>
+            </tr>
+            <tr>
+                <td><strong>4</strong></td>
+                <td>19 Mar 2026</td>
+                <td>16.61 km</td>
+                <td>11.4 km/h</td>
+                <td>1h 27m</td>
+                <td>+66.5m</td>
+            </tr>
+            <tr>
+                <td><strong>3</strong></td>
+                <td>22 Feb 2026</td>
+                <td>14.15 km</td>
+                <td>19.1 km/h</td>
+                <td>44m</td>
+                <td>+49.7m</td>
+            </tr>
+            <tr>
+                <td><strong>2</strong></td>
+                <td>22 Feb 2026</td>
+                <td>12.13 km</td>
+                <td><strong>21.3 km/h</strong></td>
+                <td>34m</td>
+                <td>+26.6m</td>
+            </tr>
+            <tr>
+                <td><strong>1</strong></td>
+                <td>07 Jan 2026</td>
+                <td>7.83 km</td>
+                <td>9.2 km/h</td>
+                <td>50m</td>
+                <td>+12.2m</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+</div>
+
+
+</body>
+</html>

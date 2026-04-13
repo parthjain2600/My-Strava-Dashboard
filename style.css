@@ -1,0 +1,407 @@
+/* =============================================
+   style.css — Parth's Activity Dashboard
+   Web Design Term Assessment 2, NFSU Gandhinagar
+   ============================================= */
+
+
+/* ---- 1. RESET & BODY ---- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #222222;
+}
+
+
+/* ---- 2. HEADINGS & TEXT ---- */
+
+h1 {
+    font-size: 26px;
+    color: #fc4c02;
+    margin-bottom: 6px;
+     border-bottom: 4px solid #fc4c02;
+}
+
+h2 {
+    font-size: 18px;
+    color: #333333;
+    margin-top: 28px;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #fc4c02;
+}
+
+h3 {
+    font-size: 15px;
+    color: #444444;
+    margin-bottom: 8px;
+}
+
+p {
+    font-size: 14px;
+    color: #555555;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #dddddd;
+    margin: 24px 0;
+}
+
+
+/* ---- 3. NAVIGATION BAR ---- */
+
+nav {
+    background-color: #ffffff;
+    border-bottom: 3px solid #fc4c02;
+    padding: 10px 24px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.nav-heading {
+    font-size: 17px;
+    font-weight: bold;
+    color: #222222;
+    margin-right: 16px;
+}
+
+nav ul li a {
+    padding: 6px 13px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #555555;
+}
+
+nav ul li a:hover {
+    background-color: #fff2ee;
+    color: #fc4c02;
+    text-decoration: none;
+}
+
+nav ul li a.active {
+    background-color: #fc4c02;
+    color: #ffffff;
+}
+
+
+/* ---- 4. PAGE WRAPPER ---- */
+
+.page {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 28px 20px 60px 20px;
+}
+
+
+/* ---- 5. STAT CARDS ---- */
+
+/* Grid: 4 cards in a row */
+.card-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+/* 2-card row variant */
+.card-row-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    padding: 16px;
+}
+
+
+
+.stat-card .label {
+    font-size: 11px;
+    color: #888888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.stat-card .value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #222222;
+}
+
+
+
+.stat-card .note {
+    font-size: 12px;
+    color: #999999;
+    margin-top: 4px;
+}
+
+
+
+/* ---- 8. TABLES ---- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 24px;
+    font-size: 13px;
+}
+
+table th {
+    background-color: #fc4c02;
+    color: #ffffff;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+/* Blue header variant for cycling tables */
+table.blue-head th {
+    background-color: #2563eb;
+}
+
+table td {
+    padding: 9px 12px;
+    border-bottom: 1px solid #eeeeee;
+    color: #333333;
+}
+
+table tr:last-child td {
+    border-bottom: none;
+}
+
+table tr:hover td {
+    background-color: #fff8f5;
+}
+
+/* ---- 10. ACTIVITY CARDS (grid) ---- */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13px;
+    margin-bottom: 24px;
+}
+
+.activity-card {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.activity-card:hover {
+    border-color: #fc4c02;
+}
+
+/* Blue border on hover for cycling cards */
+.activity-card.cycling:hover {
+    border-color: #2563eb;
+}
+
+.activity-card .ac-date {
+    font-size: 11px;
+    color: #999999;
+    margin-bottom: 3px;
+}
+
+.activity-card .ac-name {
+    font-size: 14px;
+    font-weight: bold;
+    color: #222222;
+    margin-bottom: 12px;
+}
+
+/* 3 metric boxes inside each card */
+.ac-metrics {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 6px;
+}
+
+.ac-metrics .m-label {
+    font-size: 10px;
+    color: #aaaaaa;
+    text-transform: uppercase;
+}
+
+.ac-metrics .m-value {
+    font-size: 13px;
+    font-weight: bold;
+    color: #222222;
+}
+
+.activity-card hr {
+    border: none;
+    border-top: 1px solid #eeeeee;
+    margin: 10px 0;
+}
+
+
+/* ---- 12. PROFILE ---- */
+
+.profile-box {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 22px;
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.profile-avatar {
+    width: 72px;
+    height: 72px;
+    background-color: #fc4c02;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #ffffff;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.profile-name {
+    font-size: 20px;
+    font-weight: bold;
+    color: #222222;
+}
+
+.profile-sub {
+    font-size: 13px;
+    color: #777777;
+    margin-top: 4px;
+}
+
+
+
+
+/* ---- 13. FORM ---- */
+
+.form-box {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 22px;
+    margin-bottom: 22px;
+}
+
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px 11px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 13px;
+    color: #222222;
+    box-sizing: border-box;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #fc4c02;
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 85px;
+}
+
+
+
+.radio-group, .checkbox-group {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 4px;
+}
+
+.radio-group label, .checkbox-group label {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.pace-box {
+    padding: 8px 11px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    font-size: 13px;
+    color: #888888;
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 9px 18px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    text-decoration: none;
+}
+
+.btn-orange {
+    background-color: #fc4c02;
+    color: #ffffff;
+}
+
+.video {display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    
+        max-width: 980px;
+  margin: 0 auto;   
+  padding: 20px; 
+}
+

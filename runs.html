@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Runs — Parth's Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <ul>
+        <img src="Strava logo.png" alt="Strava Logo" style="width: 50px; height: 50px; margin-right: 8px;">
+        <li><span class="nav-heading">🏃 Parth's Strava Dashboard</span></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="runs.html" class="active">Runs</a></li>
+        <li><a href="cycling.html">Cycling</a></li>
+        <li><a href="stats.html">Stats</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="log.html">Log Activity</a></li>
+    </ul>
+</nav>
+
+<div class="page">
+
+    <h1>🏃 All Runs</h1>
+    
+    <!-- QUICK STATS -->
+    <div class="card-row">
+        <div class="stat-card">
+            <div class="label">Total Runs</div>
+            <div class="value">38</div>
+        </div>
+        <div class="stat-card">
+            <div class="label">Total Distance</div>
+            <div class="value">155.55 km</div>
+        </div>
+        <div class="stat-card">
+            <div class="label">Average Pace</div>
+            <div class="value">6:06/km</div>
+        </div>
+        <div class="stat-card">
+            <div class="label">Longest Run</div>
+            <div class="value">14.16 km</div>
+            <div class="note">14 Feb 2026</div>
+        </div>
+    </div>
+
+    <!-- HIGHLIGHT CARDS -->
+    <h2>Highlight Runs</h2>
+    <div class="card-grid">
+
+        <div class="activity-card">
+            <div class="ac-date">23 Aug 2025</div>
+            <div class="ac-name">🎉 Run #1 — First Ever Run!</div>
+            <div class="ac-metrics">
+                <div><div class="m-label">Distance</div><div class="m-value">5.47 km</div></div>
+                <div><div class="m-label">Pace</div><div class="m-value">12:32/km</div></div>
+                <div><div class="m-label">Duration</div><div class="m-value">1h 8m</div></div>
+            </div>
+        </div>
+
+        <div class="activity-card">
+            <div class="ac-date">27 Sep 2025</div>
+            <div class="ac-name">🏆 Run #6 — First 10 km!</div>
+            <div class="ac-metrics">
+                <div><div class="m-label">Distance</div><div class="m-value">10.28 km</div></div>
+                <div><div class="m-label">Pace</div><div class="m-value">7:55/km</div></div>
+                <div><div class="m-label">Duration</div><div class="m-value">1h 21m</div></div>
+            </div> 
+        </div>
+
+        <div class="activity-card">
+            <div class="ac-date">17 Nov 2025</div>
+            <div class="ac-name">⚡ Run #14 — Best 5K Pace!</div>
+            <div class="ac-metrics">
+                <div><div class="m-label">Distance</div><div class="m-value">5.91 km</div></div>
+                <div><div class="m-label">Pace</div><div class="m-value">5:19/km</div></div>
+                <div><div class="m-label">Duration</div><div class="m-value">31m</div></div>
+            </div>
+        </div>
+
+        <div class="activity-card">
+            <div class="ac-date">17 Jan 2026</div>
+            <div class="ac-name">Run #23 — 10 km Again!</div>
+            <div class="ac-metrics">
+                <div><div class="m-label">Distance</div><div class="m-value">10.04 km</div></div>
+                <div><div class="m-label">Pace</div><div class="m-value">5:58/km</div></div>
+                <div><div class="m-label">Duration</div><div class="m-value">59m</div></div>
+            </div>
+        </div>
+
+        <div class="activity-card">
+            <div class="ac-date">14 Feb 2026</div>
+            <div class="ac-name">🏅 Run #30 — Longest Run!</div>
+            <div class="ac-metrics">
+                <div><div class="m-label">Distance</div><div class="m-value">14.16 km</div></div>
+                <div><div class="m-label">Pace</div><div class="m-value">6:37/km</div></div>
+                <div><div class="m-label">Duration</div><div class="m-value">1h 33m</div></div>
+            </div>
+        </div>
+
+        <div class="activity-card">
+            <div class="ac-date">25 Mar 2026</div>
+            <div class="ac-name">Run #38 — Latest Run</div>
+            <div class="ac-metrics">
+                <div><div class="m-label">Distance</div><div class="m-value">0.69 km</div></div>
+                <div><div class="m-label">Pace</div><div class="m-value">3:36/km</div></div>
+                <div><div class="m-label">Duration</div><div class="m-value">2m</div></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ALL RUNS TABLE -->
+    <h2>All 38 Runs</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Date</th>
+                <th>Distance</th>
+                <th>Pace</th>
+                <th>Duration</th>
+                <th>Elevation</th>
+                <th>Category</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td><strong>38</strong></td><td>25 Mar 2026</td><td>0.69 km</td><td>3:36 /km</td><td>2m</td><td>+4.5m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>37</strong></td><td>21 Mar 2026</td><td>7.69 km</td><td>6:02 /km</td><td>46m</td><td>+21.5m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>36</strong></td><td>18 Mar 2026</td><td>1.00 km</td><td>4:03 /km</td><td>4m</td><td>+4.7m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>35</strong></td><td>14 Mar 2026</td><td>5.06 km</td><td>6:51 /km</td><td>34m</td><td>+29.3m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>34</strong></td><td>08 Mar 2026</td><td>4.67 km</td><td>5:35 /km</td><td>26m</td><td>+5.5m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>33</strong></td><td>03 Mar 2026</td><td>0.79 km</td><td>6:06 /km</td><td>4m</td><td>+10.4m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>32</strong></td><td>26 Feb 2026</td><td>0.81 km</td><td>4:52 /km</td><td>3m</td><td>+12.4m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>31</strong></td><td>25 Feb 2026</td><td>1.00 km</td><td>3:58 /km</td><td>3m</td><td>+4.7m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>30</strong></td><td>14 Feb 2026</td><td>14.16 km</td><td>6:37 /km</td><td>1h 33m</td><td>+42.7m</td><td><span class="badge badge-green">Long</span></td></tr>
+            <tr><td><strong>29</strong></td><td>11 Feb 2026</td><td>4.35 km</td><td>7:27 /km</td><td>32m</td><td>+14.3m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>28</strong></td><td>31 Jan 2026</td><td>7.61 km</td><td>5:58 /km</td><td>45m</td><td>+22.4m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>27</strong></td><td>29 Jan 2026</td><td>3.73 km</td><td>4:54 /km</td><td>18m</td><td>+18.8m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>26</strong></td><td>28 Jan 2026</td><td>1.01 km</td><td>4:22 /km</td><td>4m</td><td>+6.6m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>25</strong></td><td>24 Jan 2026</td><td>6.95 km</td><td>6:52 /km</td><td>47m</td><td>+23.3m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>24</strong></td><td>19 Jan 2026</td><td>3.18 km</td><td>5:21 /km</td><td>17m</td><td>+13.2m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>23</strong></td><td>17 Jan 2026</td><td>10.04 km</td><td>5:58 /km</td><td>59m</td><td>+12.1m</td><td><span class="badge badge-green">Long</span></td></tr>
+            <tr><td><strong>22</strong></td><td>12 Jan 2026</td><td>5.15 km</td><td>5:25 /km</td><td>27m</td><td>+13.3m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>21</strong></td><td>10 Jan 2026</td><td>2.37 km</td><td>5:22 /km</td><td>12m</td><td>+11.6m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>20</strong></td><td>08 Jan 2026</td><td>1.71 km</td><td>5:17 /km</td><td>9m</td><td>+5.8m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>19</strong></td><td>08 Jan 2026</td><td>1.68 km</td><td>5:14 /km</td><td>8m</td><td>+3.7m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>18</strong></td><td>05 Dec 2025</td><td>7.03 km</td><td>5:28 /km</td><td>38m</td><td>+17.6m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>17</strong></td><td>29 Nov 2025</td><td>1.43 km</td><td>4:38 /km</td><td>6m</td><td>+3.0m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>16</strong></td><td>23 Nov 2025</td><td>1.76 km</td><td>5:02 /km</td><td>8m</td><td>+7.1m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>15</strong></td><td>23 Nov 2025</td><td>1.38 km</td><td>4:49 /km</td><td>6m</td><td>+2.6m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>14</strong></td><td>17 Nov 2025</td><td>5.91 km</td><td>5:19 /km</td><td>31m</td><td>+19.9m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>13</strong></td><td>13 Nov 2025</td><td>0.86 km</td><td>6:07 /km</td><td>5m</td><td>+2.4m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>12</strong></td><td>13 Nov 2025</td><td>1.23 km</td><td>6:21 /km</td><td>7m</td><td>+2.7m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>11</strong></td><td>10 Nov 2025</td><td>5.72 km</td><td>6:01 /km</td><td>34m</td><td>+16.9m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>10</strong></td><td>08 Nov 2025</td><td>5.99 km</td><td>5:49 /km</td><td>34m</td><td>+19.8m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>9</strong></td><td>06 Nov 2025</td><td>2.52 km</td><td>5:52 /km</td><td>14m</td><td>+8.4m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>8</strong></td><td>16 Oct 2025</td><td>2.92 km</td><td>5:57 /km</td><td>17m</td><td>+84.3m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>7</strong></td><td>05 Oct 2025</td><td>3.29 km</td><td>13:48 /km</td><td>45m</td><td>+7.6m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>6</strong></td><td>27 Sep 2025</td><td>10.28 km</td><td>7:55 /km</td><td>1h 21m</td><td>+26.3m</td><td><span class="badge badge-green">Long</span></td></tr>
+            <tr><td><strong>5</strong></td><td>22 Sep 2025</td><td>1.78 km</td><td>5:35 /km</td><td>9m</td><td>+7.3m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>4</strong></td><td>22 Sep 2025</td><td>1.37 km</td><td>5:42 /km</td><td>7m</td><td>+2.9m</td><td><span class="badge badge-orange">Short</span></td></tr>
+            <tr><td><strong>3</strong></td><td>18 Sep 2025</td><td>6.28 km</td><td>6:36 /km</td><td>41m</td><td>+21.7m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>2</strong></td><td>25 Aug 2025</td><td>7.30 km</td><td>8:32 /km</td><td>1h 2m</td><td>+43.2m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+            <tr><td><strong>1</strong></td><td>23 Aug 2025</td><td>5.47 km</td><td>12:32 /km</td><td>1h 8m</td><td>+77.8m</td><td><span class="badge badge-blue">Mid</span></td></tr>
+        </tbody>
+    </table>
+
+</div>
+
+</body>
+</html>
